@@ -1,0 +1,31 @@
+package com.nt.bike;
+
+public class SportsBike implements Bike
+{
+
+	@Override
+	public void start() 
+	{
+		System.out.println("SportsBike(KTM-Duke)::Bike Started");	
+	}
+
+	@Override
+	public void drive() 
+	{
+		System.out.println("SportsBike(KTM-Duke)::Bike is Drived");
+	}
+
+	@Override
+	public void stop() 
+	{
+		System.out.println("SportsBike(KTM-Duke)::Bike is Stoped");	
+	}
+
+	@Override
+	public void park() 
+	{
+		System.out.println("SportsBike(KTM-Duke)::Bike is Parked");
+	}
+
+}
+
